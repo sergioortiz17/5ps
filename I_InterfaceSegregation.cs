@@ -7,14 +7,14 @@ namespace SOLID.ISP
     interface IWorkerMal
     {
         void Trabajar();
-//void Comer();
+        void Comer();
         void Dormir();
     }
 
     class RobotMal : IWorkerMal
     {
         public void Trabajar() => Console.WriteLine("Robot trabajando...");
-        //public void Comer() => throw new NotImplementedException(); // Los robots no comen
+        public void Comer() => throw new NotImplementedException(); // Los robots no comen
         public void Dormir() => throw new NotImplementedException(); // Los robots no duermen
     }
 
@@ -49,8 +49,8 @@ namespace SOLID.ISP
             Console.WriteLine("--- MAL: RobotMal obligado a implementar métodos que no usa ---");
             var robotMal = new RobotMal();
             robotMal.Trabajar();
-            //try { robotMal.Comer(); }
-            //catch (NotImplementedException) { Console.WriteLine("ERROR: Robot.Comer() - NotImplementedException"); }
+            try { robotMal.Comer(); }
+            catch (NotImplementedException) { Console.WriteLine("ERROR: Robot.Comer() - NotImplementedException"); }
             try { robotMal.Dormir(); }
             catch (NotImplementedException) { Console.WriteLine("ERROR: Robot.Dormir() - NotImplementedException"); }
 

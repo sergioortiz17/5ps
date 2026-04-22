@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SolidDemo")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4267f608ddb61629c367f14a0f14ca98663412ce")]
 [assembly: System.Reflection.AssemblyProductAttribute("SolidDemo")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SolidDemo")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

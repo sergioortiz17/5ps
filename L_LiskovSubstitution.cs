@@ -31,6 +31,18 @@ namespace SOLID.LSP
         public void Volar() => Console.WriteLine("Águila volando alto!");
     }
 
+    class Condor : IAveVoladora
+    {
+        public void Comer() => Console.WriteLine("Cóndor comiendo...");
+        public void Volar() => Console.WriteLine("Cóndor volando en las montañas!");
+    }
+
+    class Halcon : IAveVoladora
+    {
+        public void Comer() => Console.WriteLine("Cóndor comiendo...");
+        public void Volar() => Console.WriteLine("Halcon volando en las sierras!");
+    }
+
     class Pinguino : IAve
     {
         public void Comer() => Console.WriteLine("Pingüino comiendo...");
@@ -43,17 +55,24 @@ namespace SOLID.LSP
 
         public static void Run()
         {
-            Console.WriteLine("--- MAL: PingüinoMal hereda Volar() pero no puede hacerlo ---");
-            var pingüinoMal = new PingüinoMal();
-            try { pingüinoMal.Volar(); }
+            Console.WriteLine("--- MAL: intercambio rompe el programa ---");
+            AveMal a = new AveMal();
+            a.Volar(); // OK
+
+            a = new PingüinoMal(); // intercambio por la hija
+            try { a.Volar(); }
             catch (NotSupportedException e) { Console.WriteLine($"ERROR: {e.Message}"); }
 
-            Console.WriteLine("\n--- BIEN: Interfaces separadas por comportamiento ---");
-            HacerVolar(new Aguila());
-            var pinguino = new Pinguino();
-            pinguino.Comer();
-            pinguino.Nadar();
-            // HacerVolar(pinguino); // Error de compilación: correcto por diseño
+            Console.WriteLine("\n--- BIEN: intercambio funciona sin problemas ---");
+            IAveVoladora v = new Aguila();
+            HacerVolar(v); // OK
+
+            v = new Condor(); // intercambio por otra hija
+            HacerVolar(v); // también OK
+
+            v = new Halcon(); // intercambio por otra hija
+            HacerVolar(v); // también OK
+
         }
     }
 }
