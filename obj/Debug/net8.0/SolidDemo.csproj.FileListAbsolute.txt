@@ -1,0 +1,14 @@
+/home/sergio/Desktop/ITSC/5ps/bin/Debug/net8.0/SolidDemo
+/home/sergio/Desktop/ITSC/5ps/bin/Debug/net8.0/SolidDemo.deps.json
+/home/sergio/Desktop/ITSC/5ps/bin/Debug/net8.0/SolidDemo.runtimeconfig.json
+/home/sergio/Desktop/ITSC/5ps/bin/Debug/net8.0/SolidDemo.dll
+/home/sergio/Desktop/ITSC/5ps/bin/Debug/net8.0/SolidDemo.pdb
+/home/sergio/Desktop/ITSC/5ps/obj/Debug/net8.0/SolidDemo.GeneratedMSBuildEditorConfig.editorconfig
+/home/sergio/Desktop/ITSC/5ps/obj/Debug/net8.0/SolidDemo.AssemblyInfoInputs.cache
+/home/sergio/Desktop/ITSC/5ps/obj/Debug/net8.0/SolidDemo.AssemblyInfo.cs
+/home/sergio/Desktop/ITSC/5ps/obj/Debug/net8.0/SolidDemo.csproj.CoreCompileInputs.cache
+/home/sergio/Desktop/ITSC/5ps/obj/Debug/net8.0/SolidDemo.dll
+/home/sergio/Desktop/ITSC/5ps/obj/Debug/net8.0/refint/SolidDemo.dll
+/home/sergio/Desktop/ITSC/5ps/obj/Debug/net8.0/SolidDemo.pdb
+/home/sergio/Desktop/ITSC/5ps/obj/Debug/net8.0/SolidDemo.genruntimeconfig.cache
+/home/sergio/Desktop/ITSC/5ps/obj/Debug/net8.0/ref/SolidDemo.dll
